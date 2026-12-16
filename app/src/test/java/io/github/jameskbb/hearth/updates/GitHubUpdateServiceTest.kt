@@ -26,7 +26,7 @@ class GitHubUpdateServiceTest {
     private val release = UpdateRelease(
         versionCode = 4,
         versionName = "0.2.0",
-        apkUrl = "https://github.com/jameskbb/hearth/releases/download/v0.2.0/app-release.apk",
+        apkUrl = "https://github.com/jameskrape/hearth/releases/download/v0.2.0/app-release.apk",
         sha256 = MessageDigest.getInstance("SHA-256").digest(payload).joinToString("") { "%02x".format(it) },
         sizeBytes = payload.size.toLong(),
         minSdk = 21,

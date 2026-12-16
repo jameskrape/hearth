@@ -6,7 +6,7 @@ import java.util.Locale
 
 /** A deliberately small release format. All fields are untrusted until validated. */
 object UpdateManifest {
-    const val RELEASE_URL = "https://api.github.com/repos/jameskbb/hearth/releases/latest"
+    const val RELEASE_URL = "https://api.github.com/repos/jameskrape/hearth/releases/latest"
     const val MANIFEST_ASSET = "hearth-update.json"
     const val APK_ASSET = "app-release.apk"
     const val MAX_APK_BYTES = 256L * 1024 * 1024
@@ -32,7 +32,7 @@ object UpdateManifest {
         require(apkSize in 1..MAX_APK_BYTES)
         fun url(asset: JSONObject, name: String): String {
             val value = asset.get("browser_download_url") as? String ?: error("url")
-            require(value == "https://github.com/jameskbb/hearth/releases/download/$tag/$name")
+            require(value == "https://github.com/jameskrape/hearth/releases/download/$tag/$name")
             return value
         }
         Assets(url(manifest, MANIFEST_ASSET), url(apk, APK_ASSET), apkSize)
@@ -76,9 +76,9 @@ object UpdateUrlPolicy {
         val uri = URI(url)
         uri.scheme == "https" && uri.rawUserInfo == null && uri.port == -1 && uri.rawFragment == null &&
             when (uri.host) {
-                "api.github.com" -> uri.rawPath == "/repos/jameskbb/hearth/releases/latest" && uri.rawQuery == null
+                "api.github.com" -> uri.rawPath == "/repos/jameskrape/hearth/releases/latest" && uri.rawQuery == null
                 "github.com" -> uri.rawQuery == null && uri.rawPath.matches(
-                    Regex("/jameskbb/hearth/releases/download/[A-Za-z0-9][A-Za-z0-9._+-]{0,79}/(?:hearth-update\\.json|app-release\\.apk)"),
+                    Regex("/jameskrape/hearth/releases/download/[A-Za-z0-9][A-Za-z0-9._+-]{0,79}/(?:hearth-update\\.json|app-release\\.apk)"),
                 )
                 in assetHosts -> uri.rawPath.startsWith("/") && !uri.rawPath.contains("%")
                 else -> false

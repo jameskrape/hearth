@@ -8,7 +8,7 @@ import org.junit.Assert.fail
 import org.junit.Test
 
 class UpdateManifestTest {
-    private val prefix = "https://github.com/jameskbb/hearth/releases/download/v0.2.0/"
+    private val prefix = "https://github.com/jameskrape/hearth/releases/download/v0.2.0/"
     private fun assets(): JSONObject = JSONObject("""{
         "draft":false,"prerelease":false,"tag_name":"v0.2.0",
         "assets":[
@@ -43,9 +43,9 @@ class UpdateManifestTest {
         listOf(
             "https://example.com/app-release.apk",
             "https://github.com/other/hearth/releases/download/v0.2.0/app-release.apk",
-            "https://github.com/jameskbb/hearth/releases/download/v0.2.0/../app-release.apk",
+            "https://github.com/jameskrape/hearth/releases/download/v0.2.0/../app-release.apk",
             "${prefix}app-release.apk?redirect=elsewhere",
-            "http://github.com/jameskbb/hearth/releases/download/v0.2.0/app-release.apk",
+            "http://github.com/jameskrape/hearth/releases/download/v0.2.0/app-release.apk",
         ).forEach { url ->
             val root = assets()
             root.getJSONArray("assets").getJSONObject(1).put("browser_download_url", url)
@@ -105,17 +105,17 @@ class UpdateManifestTest {
             "https://objects.githubusercontent.com/github-production-release-asset/file?token=example",
         ).forEach { assertTrue(it, UpdateUrlPolicy.allowed(it)) }
         listOf(
-            "http://github.com/jameskbb/hearth/releases/download/v0.2.0/app-release.apk",
-            "https://github.com.evil.example/jameskbb/hearth/releases/download/v0.2.0/app-release.apk",
+            "http://github.com/jameskrape/hearth/releases/download/v0.2.0/app-release.apk",
+            "https://github.com.evil.example/jameskrape/hearth/releases/download/v0.2.0/app-release.apk",
             "https://evil.example/file.apk",
-            "https://user@github.com/jameskbb/hearth/releases/download/v0.2.0/app-release.apk",
+            "https://user@github.com/jameskrape/hearth/releases/download/v0.2.0/app-release.apk",
             "${prefix}app-release.apk#other",
             "${prefix}app-release.apk?other",
-            "https://github.com:443/jameskbb/hearth/releases/download/v0.2.0/app-release.apk",
-            "https://github.com/jameskbb/hearth/releases/download/v0.2.0/%2e%2e/app-release.apk",
+            "https://github.com:443/jameskrape/hearth/releases/download/v0.2.0/app-release.apk",
+            "https://github.com/jameskrape/hearth/releases/download/v0.2.0/%2e%2e/app-release.apk",
             "https://api.github.com/repos/other/hearth/releases/latest",
-            "https://api.github.com/repos/jameskbb/hearth/releases/latest?token=example",
-            "https://raw.githubusercontent.com/jameskbb/hearth/main/app-release.apk",
+            "https://api.github.com/repos/jameskrape/hearth/releases/latest?token=example",
+            "https://raw.githubusercontent.com/jameskrape/hearth/main/app-release.apk",
         ).forEach { assertFalse(it, UpdateUrlPolicy.allowed(it)) }
     }
 

@@ -14,7 +14,7 @@ the candidate over it.
 Verify the candidate's exact revision on CI and review its own retained logs
 and artifacts before publication. Repository settings are configured separately;
 exporting source does not transfer issues, stars, signing keys, or security
-settings. README links use the intended public name, `jameskbb/hearth`.
+settings. README links use the intended public name, `jameskrape/hearth`.
 
 The maintainer performs the final name swap and visibility change: retain the
 original under a distinct private archive name, give the verified candidate
@@ -63,7 +63,7 @@ those logs still fail. These exceptions never apply to repository content.
 
 Builds, lint, ordinary unit tests, APK compatibility checks, and the Android
 API 21 through 36 framework matrix remain part of
-[CI](https://github.com/jameskbb/hearth/actions/workflows/ci.yml).
+[CI](https://github.com/jameskrape/hearth/actions/workflows/ci.yml).
 Checks run on CI; this preparation does not require a local emulator or TV.
 
 ## Visibility and platform settings

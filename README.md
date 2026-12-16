@@ -3,10 +3,10 @@
 ![Hearth: a quiet home screen over a dusk landscape](docs/images/readme-title-hearth.png)
 
 <p align="center">
-  <a href="https://github.com/jameskbb/hearth/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/jameskbb/hearth/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI"></a>
-  <a href="https://github.com/jameskbb/hearth/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/jameskbb/hearth?sort=semver&style=for-the-badge&logo=github&logoColor=white&label=Release&color=2e6b4e"></a>
-  <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/jameskbb/hearth?style=for-the-badge&label=License&color=blue"></a>
-  <a href="gradle/libs.versions.toml"><img alt="Kotlin" src="https://img.shields.io/badge/dynamic/toml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjameskbb%2Fhearth%2Fmain%2Fgradle%2Flibs.versions.toml&query=%24.versions.kotlin&label=Kotlin&style=for-the-badge&logo=kotlin&logoColor=white&color=7F52FF"></a>
+  <a href="https://github.com/jameskrape/hearth/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/jameskrape/hearth/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI"></a>
+  <a href="https://github.com/jameskrape/hearth/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/jameskrape/hearth?sort=semver&style=for-the-badge&logo=github&logoColor=white&label=Release&color=2e6b4e"></a>
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/jameskrape/hearth?style=for-the-badge&label=License&color=blue"></a>
+  <a href="gradle/libs.versions.toml"><img alt="Kotlin" src="https://img.shields.io/badge/dynamic/toml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fjameskrape%2Fhearth%2Fmain%2Fgradle%2Flibs.versions.toml&query=%24.versions.kotlin&label=Kotlin&style=for-the-badge&logo=kotlin&logoColor=white&color=7F52FF"></a>
   <a href="#compatibility"><img alt="Platforms" src="https://img.shields.io/badge/Platforms-Fire%20TV%20%7C%20Android%20TV-23476b?style=for-the-badge&logo=android&logoColor=white"></a>
 </p>
 
@@ -77,7 +77,7 @@ Set `ANDROID_HOME` to your SDK directory, or set `sdk.dir` in an untracked
 `local.properties` file.
 
 ```bash
-git clone https://github.com/jameskbb/hearth.git
+git clone https://github.com/jameskrape/hearth.git
 cd hearth
 ./gradlew assembleDebug
 adb connect <tv-ip>:5555
@@ -135,7 +135,7 @@ Read the [privacy details](PRIVACY.md).
 
 Bug reports, documentation fixes, compatibility reports, and theme contributions
 are welcome. Start with [Contributing](CONTRIBUTING.md) for the build setup,
-tests, and design guidelines. Open an [issue](https://github.com/jameskbb/hearth/issues)
+tests, and design guidelines. Open an [issue](https://github.com/jameskrape/hearth/issues)
 with reproducible steps and an Android or Fire OS version. Please leave private
 device identifiers and signing details out of reports.
 

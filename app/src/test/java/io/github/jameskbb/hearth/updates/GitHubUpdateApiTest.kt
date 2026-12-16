@@ -18,8 +18,8 @@ import javax.net.ssl.HttpsURLConnection
 
 class GitHubUpdateApiTest {
     @get:Rule val temp = TemporaryFolder()
-    private val apkUrl = "https://github.com/jameskbb/hearth/releases/download/v0.2.0/app-release.apk"
-    private val manifestUrl = "https://github.com/jameskbb/hearth/releases/download/v0.2.0/hearth-update.json"
+    private val apkUrl = "https://github.com/jameskrape/hearth/releases/download/v0.2.0/app-release.apk"
+    private val manifestUrl = "https://github.com/jameskrape/hearth/releases/download/v0.2.0/hearth-update.json"
     private val release = UpdateRelease(4, "0.2.0", apkUrl, "a".repeat(64), 3, 21)
 
     private class Response(
@@ -80,7 +80,7 @@ class GitHubUpdateApiTest {
     }
 
     @Test fun rejectsCleartextRedirectAndStopsRedirectLoop() = runTest {
-        for (location in listOf("http://github.com/jameskbb/hearth/releases/download/v0.2.0/app-release.apk", apkUrl)) {
+        for (location in listOf("http://github.com/jameskrape/hearth/releases/download/v0.2.0/app-release.apk", apkUrl)) {
             val responses = mutableListOf<Response>()
             val api = GitHubUpdateApi(StandardTestDispatcher(testScheduler), connectionFactory = {
                 Response(it.toExternalForm(), 302, headers = mapOf("Location" to location)).also(responses::add)

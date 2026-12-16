@@ -37,7 +37,7 @@ import java.io.File
 
 @OptIn(ExperimentalCoroutinesApi::class)
 class UpdatesViewModelTest {
-    private val release = UpdateRelease(9, "0.2.0", "https://github.com/jameskbb/hearth/releases/download/v0.2.0/app-release.apk", "a".repeat(64), 42, 21)
+    private val release = UpdateRelease(9, "0.2.0", "https://github.com/jameskrape/hearth/releases/download/v0.2.0/app-release.apk", "a".repeat(64), 42, 21)
     private lateinit var container: Container
 
     private class Container : AppContainer {

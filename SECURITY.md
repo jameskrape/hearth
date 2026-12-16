@@ -8,7 +8,7 @@ Hearth is in early development. Security fixes target the latest source on
 Please do not post exploit details, credentials, or private device information
 in a public issue or pull request.
 
-Use [GitHub's private reporting form](https://github.com/jameskbb/hearth/security/advisories/new)
+Use [GitHub's private reporting form](https://github.com/jameskrape/hearth/security/advisories/new)
 when **Report a vulnerability** is available in the Security tab. If it is
 unavailable, open an issue titled **Private security contact requested**, with
 no vulnerability details. A maintainer can arrange a private channel before
