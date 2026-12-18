@@ -15,15 +15,15 @@ Decision records: [0006](decisions/0006-theme-packs.md),
 | Kind | Location | Discovered |
 |---|---|---|
 | Bundled | `app/src/main/assets/themes/<id>/` in the source tree | At build time; every folder with a `theme.json` is a theme |
-| Installed | `Android/data/io.github.jameskbb.hearth/files/themes/<id>/` on the device's shared storage, or a `.zip` in that folder | At app launch, when Appearance opens, and when Reload themes is selected |
+| Installed | `Android/data/io.github.jameskrape.hearth/files/themes/<id>/` on the device's shared storage, or a `.zip` in that folder | At app launch, when Appearance opens, and when Reload themes is selected |
 
 Adding a bundled theme is adding a folder; no Kotlin changes. Installing a
 pack on a TV over ADB:
 
 ```bash
-adb push misty-forest/ /sdcard/Android/data/io.github.jameskbb.hearth/files/themes/misty-forest/
+adb push misty-forest/ /sdcard/Android/data/io.github.jameskrape.hearth/files/themes/misty-forest/
 # or
-adb push misty-forest.zip /sdcard/Android/data/io.github.jameskbb.hearth/files/themes/
+adb push misty-forest.zip /sdcard/Android/data/io.github.jameskrape.hearth/files/themes/
 ```
 
 A zip holds `theme.json` at its root or inside one top-level folder. The
@@ -42,8 +42,8 @@ it cannot scan a half-copied archive.
 
 ```bash
 zip -r my-theme.zip my-theme/
-adb push my-theme.zip /sdcard/Android/data/io.github.jameskbb.hearth/files/themes/my-theme.zip.part
-adb shell mv /sdcard/Android/data/io.github.jameskbb.hearth/files/themes/my-theme.zip.part /sdcard/Android/data/io.github.jameskbb.hearth/files/themes/my-theme.zip
+adb push my-theme.zip /sdcard/Android/data/io.github.jameskrape.hearth/files/themes/my-theme.zip.part
+adb shell mv /sdcard/Android/data/io.github.jameskrape.hearth/files/themes/my-theme.zip.part /sdcard/Android/data/io.github.jameskrape.hearth/files/themes/my-theme.zip
 ```
 
 Open Settings, Theme, then select Reload themes. Hearth fingerprints the

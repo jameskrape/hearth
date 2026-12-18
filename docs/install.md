@@ -190,6 +190,20 @@ wrong size/digest, incompatible APK or different signing certificate prevents
 the update. Validate a real upgrade and installer cancellation with the
 [testing checklist](testing.md#manual-app-updates).
 
+## Moving from an earlier application ID
+
+Hearth's application ID is `io.github.jameskrape.hearth`. A build installed
+under an earlier application ID is a separate app to Android: it cannot be
+upgraded in place, and its Check for updates rejects the new APK as a
+different package. Preferences, favorites and installed theme packs do not
+carry over.
+
+1. Uninstall the earlier package (`adb shell pm list packages hearth` shows
+   its name; then `adb uninstall <that package>`).
+2. Install the current APK as in the steps above.
+3. Point Home on Fire (or the Home-button helper in use) at the new Hearth,
+   then set favorites and themes again.
+
 ## Roll back
 
 Amazon's launcher is never replaced or modified, so it always remains.
@@ -199,7 +213,7 @@ Amazon's launcher is never replaced or modified, so it always remains.
   Amazon home.
 - **Remove Hearth entirely:**
   ```bash
-  adb uninstall io.github.jameskbb.hearth
+  adb uninstall io.github.jameskrape.hearth
   ```
   Then point Home on Fire at another launcher or disable its redirect.
 - **Go back to an older Hearth build:** Android refuses to downgrade in place.

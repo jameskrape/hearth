@@ -10,7 +10,7 @@ import re
 import shutil
 import subprocess
 
-PACKAGE = "io.github.jameskbb.hearth"
+PACKAGE = "io.github.jameskrape.hearth"
 MAX_APK_BYTES = 256 * 1024 * 1024
 
 

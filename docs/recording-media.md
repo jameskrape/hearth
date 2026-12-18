@@ -48,8 +48,9 @@ demo destination screens do not belong in promotional recordings.
 
 3. In All apps, use Menu, Add to favorites to include each of the six demos.
    Arrange them as Netflix, Disney+, Hulu, ESPN, Prime Video, and YouTube.
-   Existing demo installations retain their package IDs, so an update keeps
-   the established favorites order.
+   Reinstalling a demo under the same package ID keeps the established
+   favorites order; a demo installed under an earlier package ID is a
+   separate app and must be uninstalled and added again.
 
 4. Select Single Theme and Dusk in Appearance. Use the emulator's actual
    local clock; do not change system time or global settings for a capture.

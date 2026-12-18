@@ -24,11 +24,11 @@ fun releaseKey(name: String): String =
         ?: throw GradleException("keystore.properties: '$name' is missing or empty (see docs/install.md)")
 
 android {
-    namespace = "io.github.jameskbb.hearth"
+    namespace = "io.github.jameskrape.hearth"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "io.github.jameskbb.hearth"
+        applicationId = "io.github.jameskrape.hearth"
         minSdk = 21 // Android TV 5.0 and later, including Fire OS 5 (API 22)
         targetSdk = 34
         versionCode = 6

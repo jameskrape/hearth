@@ -26,8 +26,9 @@ button, and exercises Select and Back returning to Hearth. Use All apps to
 pin and arrange the six examples for screenshots. Hide unwanted test or
 system entries using Hearth's own Hide action; do not disable system apps.
 
-Package IDs deliberately remain under `io.github.jameskbb.hearth.demo` and
-keep their original fixture suffixes for compatible upgrades:
+Package IDs are under `io.github.jameskrape.hearth.demo` and keep their
+original fixture suffixes. Demos installed under an earlier package ID are
+separate apps: uninstall them before installing these.
 
 | Service shown | Flavor and package suffix |
 |---|---|

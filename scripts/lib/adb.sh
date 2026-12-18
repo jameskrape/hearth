@@ -5,7 +5,7 @@
 # ANDROID_SERIAL: the target device; adb honors it directly. Scripts that take a
 # [serial] argument export it. With one device attached it may stay unset.
 
-HEARTH_PKG="io.github.jameskbb.hearth"
+HEARTH_PKG="io.github.jameskrape.hearth"
 HEARTH_ACTIVITY="$HEARTH_PKG/.MainActivity"
 
 if [ -z "${ADB:-}" ]; then

@@ -33,7 +33,7 @@ NAV_ALL_APPS="${NAV_ALL_APPS:-down down select}"
 NAV_SETTINGS="${NAV_SETTINGS:-down down right right select}"
 NAV_FAVORITE="${NAV_FAVORITE:-menu down select}"
 STEP_WAIT="${STEP_WAIT:-2}"
-REMOVED_FIXTURE="io.github.jameskbb.hearth.fixture.banner"
+REMOVED_FIXTURE="io.github.jameskrape.hearth.fixture.banner"
 OUT=build/smoke
 mkdir -p "$OUT"
 
@@ -81,7 +81,7 @@ else
   exit 1
 fi
 
-fx="io.github.jameskbb.hearth.fixture"
+fx="io.github.jameskrape.hearth.fixture"
 if resolves "$fx.banner" LEANBACK_LAUNCHER && resolves "$fx.icononly" LEANBACK_LAUNCHER &&
   resolves "$fx.noart" LEANBACK_LAUNCHER && resolves "$fx.phone" LAUNCHER &&
   ! resolves "$fx.phone" LEANBACK_LAUNCHER; then

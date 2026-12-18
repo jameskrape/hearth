@@ -40,8 +40,8 @@ for flavor in "${flavors[@]}"; do
   case "$flavor" in kestrel|lowtide|marquee|northwind|pinhole|puddlejump) ;; *) echo "Unknown demo flavor: $flavor" >&2; exit 2 ;; esac
   launch_hearth
   assert_foreground "$HEARTH_PKG"
-  demo="io.github.jameskbb.hearth.demo.$flavor"
-  "$ADB" shell am start -W -n "$demo/io.github.jameskbb.hearth.demo.DemoActivity" >/dev/null
+  demo="io.github.jameskrape.hearth.demo.$flavor"
+  "$ADB" shell am start -W -n "$demo/io.github.jameskrape.hearth.demo.DemoActivity" >/dev/null
   assert_foreground "$demo"
   assert_demo
   if [ -n "${DEMO_SCREENSHOTS:-}" ]; then
@@ -50,7 +50,7 @@ for flavor in "${flavors[@]}"; do
   fi
   "$ADB" shell input keyevent KEYCODE_DPAD_CENTER
   assert_foreground "$HEARTH_PKG"
-  "$ADB" shell am start -W -n "$demo/io.github.jameskbb.hearth.demo.DemoActivity" >/dev/null
+  "$ADB" shell am start -W -n "$demo/io.github.jameskrape.hearth.demo.DemoActivity" >/dev/null
   assert_foreground "$demo"
   "$ADB" shell input keyevent KEYCODE_BACK
   assert_foreground "$HEARTH_PKG"

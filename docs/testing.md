@@ -107,11 +107,11 @@ dependencies):
 
 | Module, flavor | Package | What it exercises |
 |---|---|---|
-| `fixtures` banner | `io.github.jameskbb.hearth.fixture.banner` | TV app (LEANBACK_LAUNCHER) with a 16:9 banner |
+| `fixtures` banner | `io.github.jameskrape.hearth.fixture.banner` | TV app (LEANBACK_LAUNCHER) with a 16:9 banner |
 | `fixtures` icononly | `...fixture.icononly` | TV app with an icon and no banner |
 | `fixtures` phone | `...fixture.phone` | LAUNCHER only: belongs in "Other apps" |
 | `fixtures` noart | `...fixture.noart` | TV app, no banner, fully transparent icon: monogram fallback |
-| `demoapps` (6 flavors) | `io.github.jameskbb.hearth.demo.*` | Fictional TV apps with polished banners, for README captures only |
+| `demoapps` (6 flavors) | `io.github.jameskrape.hearth.demo.*` | Fictional TV apps with polished banners, for README captures only |
 
 The `noart` icon is `fixtures/src/noart/res/drawable/fixture_icon.xml`, a
 `<shape>` rectangle with solid `#00000000` and a 96 dp size: every pixel is
@@ -229,11 +229,11 @@ your own notes; only the status belongs here.
 | Stable period shuffle | Give Evening two themes. Enter Evening, note the choice, launch an app, return, force-stop Hearth, and reboot. The choice stays for that occurrence. At the next Evening it changes when an alternative is usable. | untested |
 | Surprise Me | Enable at least three themes. Reopening Hearth and rebooting keep today's theme; advancing to the next local day chooses once and avoids yesterday's theme when possible. | untested |
 | Clock and timezone changes | While Hearth is in front, change the clock, timezone, and date across period boundaries and daylight saving transitions. The current period and next boundary update without polling or a restart. | untested |
-| Theme motion | On Home, each theme's motion is smooth (no stutter or tearing) for a few minutes; `adb shell dumpsys gfxinfo io.github.jameskbb.hearth` shows few janky frames, and focus moves on the favorites row stay as quick as with Reduce motion on. | untested |
-| Theme memory | `adb shell dumpsys meminfo io.github.jameskbb.hearth` on Home with each theme, and after browsing every card in Appearance: graphics memory settles near one theme's decoded size, never growing card after card. Launch an app and wait: Hearth's footprint drops when the system trims it, and the theme comes back on return. | untested |
+| Theme motion | On Home, each theme's motion is smooth (no stutter or tearing) for a few minutes; `adb shell dumpsys gfxinfo io.github.jameskrape.hearth` shows few janky frames, and focus moves on the favorites row stay as quick as with Reduce motion on. | untested |
+| Theme memory | `adb shell dumpsys meminfo io.github.jameskrape.hearth` on Home with each theme, and after browsing every card in Appearance: graphics memory settles near one theme's decoded size, never growing card after card. Launch an app and wait: Hearth's footprint drops when the system trims it, and the theme comes back on return. | untested |
 | Reduce motion stills | With Reduce motion on, every theme is a still image that matches its gallery preview. Manual, scheduled, and Surprise Me changes snap without a crossfade. | untested |
 | Interrupted theme transition | Browse previews quickly, enable Reduce motion during a transition, and leave Hearth during a transition. No half-transparent scene persists; returning is stable and moving scenes resume. | untested |
-| Installed pack | Push a valid pack folder and a zipped pack to `Android/data/io.github.jameskbb.hearth/files/themes/`, select Reload themes, preview both, assign them to any period, and restart. The pack and assignment survive. | untested |
+| Installed pack | Push a valid pack folder and a zipped pack to `Android/data/io.github.jameskrape.hearth/files/themes/`, select Reload themes, preview both, assign them to any period, and restart. The pack and assignment survive. | untested |
 | Live pack replacement | Select an installed pack, replace only one image while leaving `theme.json` unchanged, then select Reload themes. The backdrop and card show the new bytes, unchanged pack caches remain warm, and no reinstall is needed. | untested |
 | Incomplete or broken pack | Leave a temporary `.part` upload, push a malformed zip, a missing image, and a pack over 32 MB. Temporary files are ignored; bad packs never appear as cards, are listed with reasons, and cannot crash Hearth. Delete an assigned pack and verify the schedule falls back cleanly. | untested |
 | Background transition | Leave Hearth for another app across a schedule boundary, then return. The correct theme appears once, with the old decoded scene held until the new one is ready and no visible image edge. | untested |
@@ -257,7 +257,7 @@ your own notes; only the status belongs here.
 | Falling layers | A snow or rain variant's falling layer moves down smoothly with no visible seam where tiles meet, holds still under Reduce motion and in the background, and still reads as a gentle texture when still. | untested |
 | Weather hold and stale return | The look changes at most every 45 minutes while Hearth stays in front. Disconnecting the network until the report is over three hours old, or turning weather off, returns to the plain scene at once. | untested |
 | Weather-aware picks | With weather on and a shuffled Evening pool where only one pack has a variant for the current weather, the next Evening occurrence picks that pack. A weather change during the occurrence changes only the look, never the pack; restarting Hearth keeps the pick. | untested |
-| Variant memory | `adb shell dumpsys meminfo io.github.jameskbb.hearth` across several variant changes of one pack: graphics memory stays near one variant set's decoded size and does not grow with each change. | untested |
+| Variant memory | `adb shell dumpsys meminfo io.github.jameskrape.hearth` across several variant changes of one pack: graphics memory stays near one variant set's decoded size and does not grow with each change. | untested |
 
 Emulator status (API 28 Android TV, not a device): the smoke test passed 15 of
 15 steps against a merged development build; fixtures resolve as intended.

@@ -7,7 +7,7 @@ plugins {
 }
 
 android {
-    namespace = "io.github.jameskbb.hearth.demo"
+    namespace = "io.github.jameskrape.hearth.demo"
     compileSdk = 35
 
     defaultConfig {
@@ -21,32 +21,32 @@ android {
     productFlavors {
         create("marquee") {
             dimension = "app"
-            applicationId = "io.github.jameskbb.hearth.demo.marquee"
+            applicationId = "io.github.jameskrape.hearth.demo.marquee"
             resValue("string", "demo_label", "Hulu")
         }
         create("lowtide") {
             dimension = "app"
-            applicationId = "io.github.jameskbb.hearth.demo.lowtide"
+            applicationId = "io.github.jameskrape.hearth.demo.lowtide"
             resValue("string", "demo_label", "Disney+")
         }
         create("pinhole") {
             dimension = "app"
-            applicationId = "io.github.jameskbb.hearth.demo.pinhole"
+            applicationId = "io.github.jameskrape.hearth.demo.pinhole"
             resValue("string", "demo_label", "Prime Video")
         }
         create("northwind") {
             dimension = "app"
-            applicationId = "io.github.jameskbb.hearth.demo.northwind"
+            applicationId = "io.github.jameskrape.hearth.demo.northwind"
             resValue("string", "demo_label", "ESPN")
         }
         create("puddlejump") {
             dimension = "app"
-            applicationId = "io.github.jameskbb.hearth.demo.puddlejump"
+            applicationId = "io.github.jameskrape.hearth.demo.puddlejump"
             resValue("string", "demo_label", "YouTube")
         }
         create("kestrel") {
             dimension = "app"
-            applicationId = "io.github.jameskbb.hearth.demo.kestrel"
+            applicationId = "io.github.jameskrape.hearth.demo.kestrel"
             resValue("string", "demo_label", "Netflix")
         }
     }

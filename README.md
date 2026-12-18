@@ -82,7 +82,7 @@ cd hearth
 ./gradlew assembleDebug
 adb connect <tv-ip>:5555
 adb install -r app/build/outputs/apk/debug/app-debug.apk
-adb shell am start -n io.github.jameskbb.hearth/.MainActivity
+adb shell am start -n io.github.jameskrape.hearth/.MainActivity
 ```
 
 Replace `<tv-ip>` with your TV's address and accept its ADB authorization prompt.
